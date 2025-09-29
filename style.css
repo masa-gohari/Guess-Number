@@ -1,0 +1,49 @@
+body {
+  background: #0f0c29;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to top,
+      #24243e,
+      #302b63,
+      #0f0c29);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to top,
+      #24243e,
+      #302b63,
+      #0f0c29);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'shabnam';
+}
+
+.section {
+  width: 400px;
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.btn-guess {
+  background-color: #67C090;
+  color: white;
+}
+
+.btn-guess:hover {
+  background-color: #67C090;
+}
+
+.btn-reset {
+  background-color: #F72C5B;
+  color: white;
+}
+
+.btn-reset:hover {
+  background-color: #F72C5B;
+}
